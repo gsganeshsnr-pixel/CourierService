@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="ReadMe.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="../CourierService.Application/CourierService.Application.csproj" />
+    <Project Path="../CourierService.Domain/CourierService.Domain.csproj" />
+    <Project Path="../CourierService.Infrastructure/CourierService.Infrastructure.csproj" />
+    <Project Path="CourierService.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="../CourierService.Tests/CourierService.Tests.csproj" />
+  </Folder>
+</Solution>
